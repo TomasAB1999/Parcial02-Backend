@@ -1,30 +1,27 @@
-``` bash
-    npm init
-``` 
+# API de Aplicaciones Híbridas
 
-Creamos el index.js
-Instalamos express
-``` bash
-    npm install express
-``` 
-Instalamos dotenv
-``` bash
-    npm install dotenv
-``` 
-Creamos la estructura
-|
-|-- models/
-|-- controllers/
-|-- routes/
-|
-|-- index.js
-|-- package.json
-|-- .gitignore
+Este proyecto corresponde a una API desarrollada en el marco de la materia **Aplicaciones Híbridas**.
 
+## 📚 Información del curso
 
-Instalamos Mongoose
-``` bash
-    npm install mongoose
-``` 
+- **Materia:** Aplicaciones Híbridas  
+- **Docente:** Jonathan Emanuel Cruz  
+- **Año Lectivo:** 2025
+
+## 👨‍💻 Estudiantes
+
+- Tomás Abregú  
+- Matías Perez
+
+## 🚀 Descripción del Proyecto
+
+Esta API permite gestionar residentes, canchas y reservas en barrios privados. Accedé a los endpoints principales para visualizar y administrar los datos de la base de datos.
+
+## 🛠️ Tecnologías Utilizadas
+
+- [Lenguaje o framework principal: Node.js]
+- [Base de datos: MongoDB]
+- [Herramientas adicionales: Postman]
+
 
 
